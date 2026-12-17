@@ -1,0 +1,36 @@
+{
+  "copied": [
+    "model_qamr_v12.py",
+    "cubic_bspline_kan.py",
+    "dataset_bitstream_libjpeg.py",
+    "benchmark_qamr_recheck.py",
+    "psnrb_ijcn.py",
+    "training/train_qamr_v12_finetune_etaexp.py",
+    "losses_joint_metric_etaexp.py",
+    "losses_sota_v11.py",
+    "losses_qc_experiment.py",
+    "offset_supervision.py",
+    "evaluation/run_diagnostic_ablation.py",
+    "evaluation/run_visual_single_jpeg.py",
+    "evaluation/run_final_perceptual.py",
+    "export_qamr_perceptual_images.py"
+  ],
+  "missing": [],
+  "syntax_errors": [],
+  "source_hashes": {
+    "model_qamr_v12.py": "a083b60ca48fca5b7bfdcbc1b282ab8133bb8da16f6fb76cb54c0a6c4670f0f2",
+    "cubic_bspline_kan.py": "725e1bf22bd21ca66e12794e40eb4fd03c3923cdff6b3f78be599916dcac06a3",
+    "dataset_bitstream_libjpeg.py": "4ef1290812a3ac29ae80299b040ffe9a8e424cf56275cfbeea3c97d2411132eb",
+    "benchmark_qamr_recheck.py": "2c82e2336df905a03f2c6517d03b693d997c740a0f184f99a08c1f8447e7ca2c",
+    "psnrb_ijcn.py": "091f7467dcc2ab681ed33487bd18b03b0fbd11aa166685c70892edef264ca21a",
+    "training/train_qamr_v12_finetune_etaexp.py": "39b3b49aaba2fa0748d0dce17a6478ea780c71a36b8b4be757cdbdf100bf3d6e",
+    "losses_joint_metric_etaexp.py": "c3e03aa76d6247148368908b47f7992a7a4978cffb17b3bc52433395ec418b88",
+    "losses_sota_v11.py": "040a04da99074172aab96f7382e26183dfecdd4b2fcb4e1bd0ebeccc04ce9f4f",
+    "losses_qc_experiment.py": "ff896de91efdc62b7db315d790d082a9d0be268defd2a482f8a64bb98a277d89",
+    "offset_supervision.py": "60f9858b68264d054addb4581500a4f5bbb7f74f1ca652e10e5fb9dba745109d",
+    "evaluation/run_diagnostic_ablation.py": "45bf0b1c4f9ea37961088af855e03373de31252c431cf9cfa52a78a733c5c73c",
+    "evaluation/run_visual_single_jpeg.py": "ec98dffb7ab96bfd83d73d2097858b6f3c9ba87df5bed59ddd5f25c29a7a1bee",
+    "evaluation/run_final_perceptual.py": "cc3148a0d38d5d5df9087a2027ea9e1e121f937d87d1545cf3f2f2715954bb6d",
+    "export_qamr_perceptual_images.py": "728929ece4de6033d999a0927a7e2fa31f1305ffaf6eef7044a8233c3d93ac4f"
+  }
+}

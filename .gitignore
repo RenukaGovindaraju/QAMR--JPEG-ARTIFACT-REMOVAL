@@ -1,0 +1,48 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+*.zip
+.env
+.venv/
+runs/
+outputs/
+logs/
+datasets/raw/
+*.pending
+
+# Local environment and temporary files
+__pycache__/
+*.pyc
+.env
+*.log
+
+# Model weights and archives
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tar.gz
+
+# Local datasets and training outputs
+data/
+datasets/
+runs/
+checkpoints/
+
+# Temporary and local files
+outputs/
+__pycache__/
+*.pyc
+*.log
+.env
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tar.gz
+
+# Local validation logs
+evaluation/validation_suite/latest_run.txt
+evaluation/validation_suite/local_test_log.txt

@@ -1,0 +1,19 @@
+{
+  "model": "QAMR-v12",
+  "parameters": 46621525,
+  "base_dim": 128,
+  "stage_depths": [
+    6,
+    6,
+    8,
+    6,
+    6
+  ],
+  "conditioning_dim": 138,
+  "checkpoint": "v12_etaexp_qc01_20261015_best.pth",
+  "expected_sha256": "9e502437a6942a153456833baaf54188d37f629f7f75b1894fd750a467183726",
+  "checkpoint_exists": true,
+  "checkpoint_verified": true,
+  "actual_sha256": "9e502437a6942a153456833baaf54188d37f629f7f75b1894fd750a467183726",
+  "size_bytes": 186663943
+}

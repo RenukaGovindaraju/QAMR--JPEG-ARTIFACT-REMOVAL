@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "A0": "full",
+    "A1": "zero luma offsets",
+    "A2": "zero chroma offsets",
+    "A3": "zero both offsets",
+    "A4": "zero frequency output",
+    "A5": "zero conditioning vector",
+    "A6": "aux RGB replaced by JPEG RGB",
+    "A7": "aux RGB replaced plus zero frequency",
+    "A8": "leave-one-image-out dataset mean conditioning across QFs",
+    "A9": "wrong-QF full descriptor",
+    "A10": "cross-fitted tile-relative mean frequency map",
+    "A11": "wrong-QF QF entry only",
+    "A12": "wrong-QF coefficient statistics only",
+    "A13": "wrong-QF table entries only"
+  },
+  "wrong_qf": {
+    "10": 40,
+    "20": 30,
+    "30": 20,
+    "40": 10
+  },
+  "descriptor_indices": {
+    "tables": [
+      0,
+      128
+    ],
+    "qf": [
+      128,
+      129
+    ],
+    "statistics": [
+      129,
+      138
+    ]
+  },
+  "offset_scope": "actual tiled occurrences incl overlap/padding plus unique original-extent blocks using full padded-grid context, two-block halo independently checked",
+  "mean_controls": "A8 mean across four QFs of other images in same dataset; A10 cross-fitted same-dataset/QF mean tile-relative spatial feature map, alternate image fold; no resizing or own-image leakage",
+  "bootstrap": "10000 paired image resamples, percentile 95%, unadjusted; intervention minus A0",
+  "metric": "local PSNR-B legacy fractional counts, integer-count audit separately"
+}

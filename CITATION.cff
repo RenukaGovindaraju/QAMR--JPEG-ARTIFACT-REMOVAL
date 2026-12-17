@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this research implementation."
+title: "QAMR: Quantization-Aware Multidomain Restoration for Color JPEG Artifact Removal"
+authors:
+  - family-names: Renuka
+    given-names: G.
+  - family-names: Vidhusha
+    given-names: S.
+type: software
+version: 0.1.0

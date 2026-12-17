@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-18T06:59:55.555758+00:00",
+  "executed_here": {
+    "unittest_cases": 16,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0,
+    "additional_checkpoint_provenance_synthetic_smoke": "passed",
+    "python_3_10_syntax_check": "passed",
+    "bash_syntax_checks": "passed",
+    "test_log_sha256": "de0dabddaf24fed0a5b6c1c269256523e1e3b2507d1bc78fb7645d00b3a91a46",
+    "coverage": [
+      "synthetic overlap and rotated-hash candidates",
+      "complete synthetic 329-image / four-QF calibration",
+      "interrupted calibration and paired-worker resume",
+      "paired identity checks and BCa bootstrap",
+      "CPU forward/backward and strict state loading for full, offsets_off, conditioner_mlp",
+      "checkpoint metadata and argparse-default collection"
+    ]
+  },
+  "local_test_environment": {
+    "torch": "2.7.1+cpu",
+    "torch_cuda_build": null,
+    "opencv": "4.11.0",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "scipy": "1.17.0"
+  },
+  "not_executed_here": {
+    "real_training_test_overlap": "requires author workstation",
+    "real_decoded_jpeg_calibration": "requires author datasets",
+    "GPU_FBCNN_JDEC_QAMR_full_LIVE1": "requires author workstation and weights",
+    "retrained_ablation_experiments": "requires documented schedule, clean training data, GPU and sufficient storage",
+    "retrained_checkpoint_evaluation": "requires completed new training"
+  },
+  "interpretation": "Software checks use synthetic temporary inputs and CPU model tests. They are not benchmark results, do not certify the historical training set, and do not establish manuscript publication readiness.",
+  "original_paper_or_weights_modified": false,
+  "submission_made": false
+}

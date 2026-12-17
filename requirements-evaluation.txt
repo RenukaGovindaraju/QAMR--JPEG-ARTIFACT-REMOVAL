@@ -1,0 +1,6 @@
+-r requirements.txt
+pyiqa==0.1.16
+lpips==0.1.4
+pytorch-msssim==1.0.0
+openpyxl==3.1.5
+timm==1.0.30
