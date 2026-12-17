@@ -1,0 +1,56 @@
+[
+  {
+    "image": "0003_buildings",
+    "width": 768,
+    "height": 512,
+    "coded_width": 768,
+    "coded_height": 512,
+    "jpeg_bytes": 25525,
+    "jpeg_KiB": 24.9267578125,
+    "bpp_original": 0.5193074544270834,
+    "bpp_coded": 0.5193074544270834,
+    "CR_raw_RGB": 46.21539666993144,
+    "roi_xywh": [
+      228,
+      30,
+      240,
+      160
+    ]
+  },
+  {
+    "image": "0004_caps",
+    "width": 768,
+    "height": 512,
+    "coded_width": 768,
+    "coded_height": 512,
+    "jpeg_bytes": 11542,
+    "jpeg_KiB": 11.271484375,
+    "bpp_original": 0.23482259114583334,
+    "bpp_coded": 0.23482259114583334,
+    "CR_raw_RGB": 102.20481718939526,
+    "roi_xywh": [
+      268,
+      133,
+      240,
+      160
+    ]
+  },
+  {
+    "image": "0005_carnivaldolls",
+    "width": 610,
+    "height": 488,
+    "coded_width": 624,
+    "coded_height": 496,
+    "jpeg_bytes": 15071,
+    "jpeg_KiB": 14.7177734375,
+    "bpp_original": 0.40502553077129805,
+    "bpp_coded": 0.3895523159636063,
+    "CR_raw_RGB": 59.25552385375887,
+    "roi_xywh": [
+      165,
+      112,
+      240,
+      160
+    ]
+  }
+]

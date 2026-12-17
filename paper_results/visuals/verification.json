@@ -1,0 +1,107 @@
+[
+  {
+    "image": "0003_buildings",
+    "method": "JPEG",
+    "output_sha256": "f30b78f220dca086b156e4004c65485cada4d4f8384c42254a5afda1a3f4c30c",
+    "rgb_psnr_recomputed": 23.64836005287018,
+    "ssim_recomputed": 0.7530396696706907
+  },
+  {
+    "image": "0003_buildings",
+    "method": "FBCNN",
+    "output_sha256": "67b87319d3668d1f7fb30ff55b173474cfd88caa4fb532078234ce738753db60",
+    "rgb_psnr_recomputed": 25.991206318350926,
+    "ssim_recomputed": 0.8143665798583649
+  },
+  {
+    "image": "0003_buildings",
+    "method": "EARN",
+    "output_sha256": "127cd46e8ecb59293a6c483317cb70bed4ade0b0e7151e1e5e236b5bfd063c53",
+    "rgb_psnr_recomputed": 26.064646750171534,
+    "ssim_recomputed": 0.8195691617430718
+  },
+  {
+    "image": "0003_buildings",
+    "method": "JDEC",
+    "output_sha256": "6aa75c3a91ea3ca983f6d7ecb9a11adf5ef8de23639428ea50335b193163a4a8",
+    "rgb_psnr_recomputed": 25.375631690001725,
+    "ssim_recomputed": 0.8075914169143071
+  },
+  {
+    "image": "0003_buildings",
+    "method": "QAMR",
+    "output_sha256": "51161876b169dd606c018a5d8fc7e0fe685528a3799ac0d02290c739e807242e",
+    "rgb_psnr_recomputed": 26.392026729430942,
+    "ssim_recomputed": 0.828059267040253
+  },
+  {
+    "image": "0004_caps",
+    "method": "JPEG",
+    "output_sha256": "77c42275a2b265906c0b843eb6626519fc9bbb6572af55d120161ddbd83e4186",
+    "rgb_psnr_recomputed": 28.614665420174553,
+    "ssim_recomputed": 0.7943292011586487
+  },
+  {
+    "image": "0004_caps",
+    "method": "FBCNN",
+    "output_sha256": "8618a4848f98af1fdf43123936ef7b39c9b02758f0e5cab6afbcbacefe6760f4",
+    "rgb_psnr_recomputed": 31.664632014994126,
+    "ssim_recomputed": 0.8668260223713836
+  },
+  {
+    "image": "0004_caps",
+    "method": "EARN",
+    "output_sha256": "b216339bbc11c9e25406acc3c7546e6e663f8de2704a47f2ebac68e26d93838c",
+    "rgb_psnr_recomputed": 31.70514254871336,
+    "ssim_recomputed": 0.8690520699940532
+  },
+  {
+    "image": "0004_caps",
+    "method": "JDEC",
+    "output_sha256": "ce7e3b2053b74f9f83ae465234b3666b24e804622e07e1082bc2f77a3b2077ae",
+    "rgb_psnr_recomputed": 31.58674641547786,
+    "ssim_recomputed": 0.8663269116111181
+  },
+  {
+    "image": "0004_caps",
+    "method": "QAMR",
+    "output_sha256": "139663bc8172a2587437f47e87aa1ebb85dcf2c9427e26aea1d3071ac640a670",
+    "rgb_psnr_recomputed": 31.99920608990839,
+    "ssim_recomputed": 0.8736939822899054
+  },
+  {
+    "image": "0005_carnivaldolls",
+    "method": "JPEG",
+    "output_sha256": "2fa554e7f5de9a2d5562341659b95dd013a8d7b87c7eb49b114ef03a0bd6361f",
+    "rgb_psnr_recomputed": 25.505116929911896,
+    "ssim_recomputed": 0.7731567553261077
+  },
+  {
+    "image": "0005_carnivaldolls",
+    "method": "FBCNN",
+    "output_sha256": "38d85d32955c3bf7b1a1504ba3ce64461975d9216246fea85b4ad3b3335a1864",
+    "rgb_psnr_recomputed": 27.857921649456017,
+    "ssim_recomputed": 0.8528584704589135
+  },
+  {
+    "image": "0005_carnivaldolls",
+    "method": "EARN",
+    "output_sha256": "611a1a99f8fd0a0d03410c088b716ce2a6032f7bc3e7919428a3f1cbd9a467e4",
+    "rgb_psnr_recomputed": 27.8748076723545,
+    "ssim_recomputed": 0.8552193356317535
+  },
+  {
+    "image": "0005_carnivaldolls",
+    "method": "JDEC",
+    "output_sha256": "dd7c63dcb147ca31f4a431326f587673e2af995787a69ef1c685871275318b66",
+    "rgb_psnr_recomputed": 27.294685355916776,
+    "ssim_recomputed": 0.8493764801931607
+  },
+  {
+    "image": "0005_carnivaldolls",
+    "method": "QAMR",
+    "output_sha256": "214930b2e6b6a8967d001ab98387a451e06371e80a762557d874817b806d46d9",
+    "rgb_psnr_recomputed": 28.158241940557165,
+    "ssim_recomputed": 0.8646895106876635
+  }
+]
