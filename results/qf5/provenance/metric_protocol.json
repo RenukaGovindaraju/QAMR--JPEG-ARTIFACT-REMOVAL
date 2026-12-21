@@ -1,0 +1,15 @@
+{
+  "pyiqa": "0.1.16",
+  "pytorch_msssim": "1.0.0",
+  "torch": "2.7.1+cu118",
+  "skimage": "0.25.2",
+  "metric_models": {
+    "lpips": "0000aa72d4c1343f8121d83ba5da4534e3513b220be43a707f61b3465849ef48",
+    "dists": "19d26d1e2e611e8d1bf2a00d1e2db165d2f3a32e3500fe1dcec557bc64262488",
+    "musiq": "e0d8975e1254dcbc02b19353362c80ab64c79df7866261492671aafebd063542"
+  },
+  "range": "RGB uint8 for classical metrics; RGB float [0,1] for neural metrics",
+  "ssim": "legacy local score cross-checked against skimage Gaussian sigma 1.5, population covariance",
+  "ms_ssim": "pytorch_msssim defaults, data_range=1, size_average=True",
+  "psnr_b": "archived validation_core local convention; not interchangeable with literature PSNR-B"
+}

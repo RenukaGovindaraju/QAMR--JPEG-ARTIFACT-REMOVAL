@@ -1,0 +1,8 @@
+{
+  "seconds_including_model_load_and_png_export": 870.8863634209993,
+  "peak_allocated_mib": 591.24462890625,
+  "peak_reserved_mib": 850.0,
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "precision": "FP32",
+  "scope": "whole group, not isolated model latency"
+}
