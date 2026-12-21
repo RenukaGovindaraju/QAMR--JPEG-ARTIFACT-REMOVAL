@@ -1,0 +1,17 @@
+--- /home/metalab/jpeg_artifact/pro/offset_supervision.py.before_order_fix	2026-10-09 10:57:25.779786381 +0530
++++ /home/metalab/jpeg_artifact/pro/offset_supervision.py	2026-11-16 15:00:54.000000000 +0530
+@@ -1,4 +1,4 @@
+-"""Ground-truth sub-bin targets with validity masks."""
++"""Raster-aligned approximate JPEG targets for new experiments."""
+ import math
+ import torch
+ import torch.nn.functional as F
+@@ -25,7 +25,7 @@
+         b,c,h,w=z.shape
+         p=(z-128).view(b,c,h//8,8,w//8,8).permute(0,1,2,4,3,5)
+         co=torch.einsum("ij,bcxyjk,kl->bcxyil",D,p,D.t())
+-        co=co.permute(0,1,2,4,3,5).reshape(b,c*64,h//8,w//8)
++        co=co.permute(0,1,4,5,2,3).reshape(b,c*64,h//8,w//8)
+         return co/(q.view(b,c*64,1,1)+1e-6)
+ 
+     ql=ql.view(B,64); qc=qc.view(B,64)

@@ -1,0 +1,2 @@
+epoch,mean_loss,kodak_crop_psnr,lr_base,lr_sub
+1,0.01152113,27.35221693,2.50000000e-08,2.50000000e-08

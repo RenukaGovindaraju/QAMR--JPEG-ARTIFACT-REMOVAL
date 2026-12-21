@@ -1,0 +1,19 @@
+[device] cuda
+[GPU] NVIDIA GeForce RTX 4070
+[Dataset] Filtered 8450 -> 3450 files (removed broken symlinks)
+[data] Training images: 3450
+[data] Validation images: 24
+[checkpoint] Strict loading successful: <All keys matched successfully>
+[checkpoint] Source: checkpoints/v12_qisbr_test_ep004_recovered_source.pth
+[checkpoint] Source epoch: 4
+[model] Parameters: 46621525
+[baseline Kodak crop PSNR] 27.34747 dB
+[epoch 01/1] loss=0.011521 Kodak_crop_PSNR=27.35222 dB lr_base=2.500e-08 lr_sub=2.500e-08 alpha_luma=0.04893 alpha_chroma=0.04880 time=1035.7s
+[BEST] Updated: checkpoints/v12_etaexp_qc01_20261015_best.pth
+
+========== FINE-TUNING SUMMARY ==========
+Initial Kodak crop PSNR: 27.34747 dB
+Best Kodak crop PSNR:    27.35222 dB
+Best fine-tune epoch:    1
+Best checkpoint:         checkpoints/v12_etaexp_qc01_20261015_best.pth
+Training log:            results/v12_finetune/v12_etaexp_qc01_20261015.csv
