@@ -77,10 +77,7 @@ checkpoint and a shared JPEG input.
 
 </details>
 
-The locally evaluated JDEC adapter does not reproduce
-the published benchmark scores. Its outputs are
-provided for diagnostic transparency and should not
-be interpreted as a validated official reproduction.
+Native JDEC evaluation reproduces the published LIVE1 RGB PSNR averages at QFs 10–40 to the reported precision. The shared-input JDEC adapter used for visual comparisons follows a different preprocessing protocol and is reported separately for diagnostic purposes.
 
 ## Benchmark Results
 
@@ -134,8 +131,7 @@ SHA-256:
 
 `9e502437a6942a153456833baaf54188d37f629f7f75b1894fd750a467183726`
 
-The checkpoint download will be enabled following
-final release approval.
+The evaluated pretrained QAMR checkpoint is publicly available under [release v0.1.0](https://github.com/RenukaGovindaraju/QAMR--JPEG-ARTIFACT-REMOVAL/releases/tag/v0.1.0).
 
 ## Evaluation Datasets
 
@@ -164,7 +160,7 @@ The evaluation protocol uses:
 - [x] Existing paired LIVE1 results recovered.
 - [ ] Clean-install reproduction.
 - [ ] Final standalone inference interface.
-- [ ] Public checkpoint release.
+- [x] Public checkpoint release.
 - [ ] Final training provenance verification.
 
 ## Limitations
