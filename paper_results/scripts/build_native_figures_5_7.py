@@ -161,7 +161,6 @@ for number, name, short in CASES:
         ("JPEG", shared_outputs["JPEG"], scores["JPEG"][name]),
         ("FBCNN", shared_outputs["FBCNN"], scores["FBCNN"][name]),
         ("EARN", shared_outputs["EARN"], scores["EARN"][name]),
-        ("Native JPEG", native_input, None),
         ("JDEC (native)", native_output, nr),
         ("QAMR", shared_outputs["QAMR"], scores["QAMR"][name])
     ]
@@ -171,8 +170,8 @@ for number, name, short in CASES:
     y1, y2 = int(h * 0.25), int(h * 0.65)
 
     fig, axes = plt.subplots(
-        3, 7,
-        figsize=(19, 8.2),
+        3, 6,
+        figsize=(17, 8.2),
         gridspec_kw={
             "height_ratios": [1.15, 1.25, 1.0]
         }
