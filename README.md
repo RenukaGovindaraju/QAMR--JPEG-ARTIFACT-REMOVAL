@@ -192,3 +192,10 @@ linear modulation and transformer-based restoration.
 Shiv Nadar University Chennai
 
 </div>
+
+## Validation Scope
+
+The historical software tests and subsequent experimental
+evaluation are documented separately.
+
+See [Validation Scope and Experimental Evidence](evaluation/validation_suite/VALIDATION_SCOPE.md).
