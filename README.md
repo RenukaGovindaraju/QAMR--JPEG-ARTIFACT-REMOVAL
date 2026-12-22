@@ -39,8 +39,7 @@ multiscale residual restoration.
 |:---:|:---:|:---:|
 | 46.62 M | 329 | 1,316 |
 
-The additional perceptual evaluation protocol covers
-387 image-quality-factor cases.
+The primary benchmark comprises 1,316 image-QF cases and 5,264 scored outputs. The additional QF5 evaluation covers 129 images from LIVE1 and Urban100, producing 258 scored JPEG and QAMR outputs and 2,064 metric entries. The manuscript's perceptual comparison uses QFs 5 and 10.
 
 ## Main Features
 
@@ -56,7 +55,7 @@ The additional perceptual evaluation protocol covers
 
 ### LIVE1 — Buildings — QF10
 
-![Buildings](assets/visual_buildings.png)
+![Buildings](paper_results/visuals/native_comparison/Figure_5_buildings_QF10.png)
 
 This example was reproduced using the evaluated QAMR
 checkpoint and a shared JPEG input.
@@ -66,18 +65,18 @@ checkpoint and a shared JPEG input.
 <details>
 <summary>Caps</summary>
 
-![Caps](assets/visual_caps.png)
+![Caps](paper_results/visuals/native_comparison/Figure_6_caps_QF10.png)
 
 </details>
 
 <details>
 <summary>Carnivaldolls</summary>
 
-![Carnivaldolls](assets/visual_carnivaldolls.png)
+![Carnivaldolls](paper_results/visuals/native_comparison/Figure_7_carnivaldolls_QF10.png)
 
 </details>
 
-Native JDEC evaluation reproduces the published LIVE1 RGB PSNR averages at QFs 10–40 to the reported precision. The shared-input JDEC adapter used for visual comparisons follows a different preprocessing protocol and is reported separately for diagnostic purposes.
+Native JDEC evaluation reproduces the published LIVE1 RGB PSNR averages at QFs 10–40 to the reported precision. The visual comparisons use native JDEC preprocessing, whereas FBCNN, EARN and QAMR share identical JPEG inputs. Native JDEC comparisons are descriptive because its encoded inputs differ. Earlier shared-input adapter results are retained separately for diagnostic purposes.
 
 ## Benchmark Results
 
