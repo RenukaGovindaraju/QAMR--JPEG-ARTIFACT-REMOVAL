@@ -141,6 +141,6 @@ After training finishes, `evaluate_retrained.py` loads each architecture with st
 
 ## Evidence and manuscript status
 
-`PENDING_TEXT_EDITS.md` lists the targeted revisions to apply after the experiments. The current LaTeX, PDF, tables, and claims remain unchanged by these tools. No submission has been made.
+The historical software checks and subsequent experimental evaluation are described in [VALIDATION_SCOPE.md](VALIDATION_SCOPE.md).
 
 `TEST_STATUS.json` and `local_test_log.txt` distinguish executed synthetic tests from unavailable real-data/GPU experiments. The synthetic fixtures and stub workers are confined to the tests and are not scientific model results.
